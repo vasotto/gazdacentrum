@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-16T21:02:11.015851+00:00",
-  "item_count": 143,
+  "generated_at": "2026-12-17T05:49:50.306206+00:00",
+  "item_count": 142,
   "items": [
+    {
+      "id": "a0f7dc3770d9d9b1",
+      "title": "Rekordot döntött a nyugat-nílusi vírus terjedése Európában",
+      "link": "https://magyarmezogazdasag.hu/2026/12/17/rekordot-dontott-a-nyugat-nilusi-virus-terjedese-europaban/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T06:06:53+00:00"
+    },
+    {
+      "id": "050d62b1d3e85ba9",
+      "title": "Ilyen növényt telepített idén sok magyar gazda: tényleg jól választottak?",
+      "link": "https://www.agrarszektor.hu/noveny/20261217/ilyen-novenyt-telepitett-iden-sok-magyar-gazda-tenyleg-jol-valasztottak-66196",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T05:02:00+00:00"
+    },
+    {
+      "id": "c1a921243ec676f2",
+      "title": "Százmilliárdokba kerülhet a Balaton vízpótlása",
+      "link": "https://mezohir.hu/2026/12/17/mezogazdasag-szazmilliardokba-kerulhet-a-balaton-vizpotlas/",
+      "source": "Mezőhír",
+      "category": "Időjárás és vízgazdálkodás",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T04:34:00+00:00"
+    },
     {
       "id": "6b67e004e511517b",
       "title": "Őszi színes bogyósok",
@@ -17,7 +47,7 @@
       "title": "Gyorsteszt az aranyszínű sárgaság kimutatására",
       "link": "https://magyarmezogazdasag.hu/2026/12/16/gyorsteszt-az-aranyszinu-sargasag-kimutatasara/",
       "source": "Magyar Mezőgazdaság",
-      "category": "Növényvédelem",
+      "category": "Növénytermesztés",
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-16T20:08:35+00:00"
@@ -463,16 +493,6 @@
       "published_at": "2026-12-16T07:51:36+00:00"
     },
     {
-      "id": "4ee6aef652bc5158",
-      "title": "Olyan eső jön ma, amilyen rég volt: ezekben a megyékben lesz a legdurvább",
-      "link": "https://www.agrarszektor.hu/noveny/20261216/olyan-eso-jon-ma-amilyen-reg-volt-ezekben-a-megyekben-lesz-a-legdurvabb-66364",
-      "source": "Agrárszektor",
-      "category": "Időjárás és vízgazdálkodás",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T07:13:00+00:00"
-    },
-    {
       "id": "be29d3cfafa864ca",
       "title": "Aszály elleni készültség decemberben? Már itt tartunk",
       "link": "https://mezohir.hu/2026/12/16/mezogazdasag-decemberben-is-fenyeget-az-aszaly/",
@@ -563,16 +583,6 @@
       "published_at": "2026-12-15T20:02:19+00:00"
     },
     {
-      "id": "75d8307c9ead8397",
-      "title": "Nőtt a jegyzés a tejpiacon – decemberi AKI elemzés",
-      "link": "https://magyarmezogazdasag.hu/2026/12/15/nott-a-jegyzes-a-tejpiacon-decemberi-aki-elemzes/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Állattenyésztés",
-      "content_type": "Piaci adat",
-      "source_type": "portál",
-      "published_at": "2026-12-15T19:03:31+00:00"
-    },
-    {
       "id": "bcf05a3adc781180",
       "title": "Különleges zöldségek hódíthatnak a magyar kertekben: a pokoli hőséget is kibírják",
       "link": "https://agronaplo.hu/agrarhirek/20261215/kulonleges-zoldsegek-hodithatnak-a-magyar-kertekben-a-pokoli-hoseget-is-kibirjak-41604",
@@ -611,16 +621,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-15T15:32:00+00:00"
-    },
-    {
-      "id": "3297a37c8c83c515",
-      "title": "Három hiba, ami miatt a téli tárolás során tönkremennek a zöldségek",
-      "link": "https://agroforum.hu/szakcikkek/zoldseg/harom-hiba-ami-miatt-a-teli-tarolas-soran-tonkremennek-a-zoldsegek/",
-      "source": "Agrofórum",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-15T13:10:00+00:00"
     },
     {
       "id": "36e726a37355620c",
@@ -881,16 +881,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-13T13:34:00+00:00"
-    },
-    {
-      "id": "596532f0dc077c96",
-      "title": "Mennyi ideje maradt a magyar növénytermesztésnek?",
-      "link": "https://mezohir.hu/2026/12/13/mezogazdasag-veszelyben-a-hazai-novenytermesztes/",
-      "source": "Mezőhír",
-      "category": "Növénytermesztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-13T11:41:00+00:00"
     },
     {
       "id": "ad8a2461bb1a94c5",
