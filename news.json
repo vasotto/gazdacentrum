@@ -1,7 +1,267 @@
 {
-  "generated_at": "2026-12-17T05:49:50.306206+00:00",
-  "item_count": 142,
+  "generated_at": "2026-12-17T12:59:55.376772+00:00",
+  "item_count": 146,
   "items": [
+    {
+      "id": "e91182bc24c9d45a",
+      "title": "Megszavazták a földtörvényt, könnyítést kapnak a gazdák",
+      "link": "https://mezohir.hu/2026/12/17/mezogazdasag-elfogadtak-a-foldtorveny-modositasat/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T12:56:13+00:00"
+    },
+    {
+      "id": "ea4120d104f49b97",
+      "title": "A KAP Nemzeti Irányító Hatóság 128/2026. számú közleménye a „Természetközeli és vizes élőhelyek kialakítását elősegítő beruházások és azok fenntartása” című (KAP-RD21-RD22-2-25 kódszámú) felhívás módosításáról",
+      "link": "https://kap.gov.hu/news/2026-12-17/135410/kap-nemzeti-iranyito-hatosag-1282026.-szamu-kozlemenye-termeszetkozeli-es",
+      "source": "KAP portál",
+      "category": "Támogatások és pályázatok",
+      "content_type": "Pályázat / támogatás",
+      "source_type": "hivatalos",
+      "published_at": "2026-12-17T12:54:10+00:00"
+    },
+    {
+      "id": "00dc1f77c138db7a",
+      "title": "Letaglózva állnak a magyar gazdák: nem tudni meddig elég még a széna",
+      "link": "https://www.agrarszektor.hu/allat/20261217/letaglozva-allnak-a-magyar-gazdak-nem-tudni-meddig-eleg-meg-a-szena-66325",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T12:28:00+00:00"
+    },
+    {
+      "id": "689b29d308b62274",
+      "title": "Spanyolország: drasztikusan nőttek az agrárium termelési költségei",
+      "link": "https://fruitveb.hu/spanyolorszag-drasztikusan-nottek-az-agrarium-termelesi-koltsegei/",
+      "source": "FruitVeB",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-12-17T12:01:00+00:00"
+    },
+    {
+      "id": "755b01dad4c7c6fc",
+      "title": "A gazdák nem örülnek annak, aminek most sokan igen",
+      "link": "https://mezohir.hu/2026/12/17/mezogazdasag-veszelyeket-rejt-az-enyhe-tel/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T11:41:00+00:00"
+    },
+    {
+      "id": "1d4e60f0f94f7114",
+      "title": "Fagyasztott csirkehús miatt indult vizsgálat: több panasz is érkezett",
+      "link": "https://www.agrarszektor.hu/elelmiszer/20261217/fagyasztott-csirkehus-miatt-indult-vizsgalat-tobb-panasz-is-erkezett-66394",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "Kutatás / elemzés",
+      "source_type": "portál",
+      "published_at": "2026-12-17T11:34:00+00:00"
+    },
+    {
+      "id": "f210c32c76c9c821",
+      "title": "Óriási visszaesés jött Magyarországon: durván bezuhant a mezőgazdaság",
+      "link": "https://agronaplo.hu/agrarhirek/20261217/oriasi-visszaeses-jott-magyarorszagon-durvan-bezuhant-a-mezogazdasag-41613",
+      "source": "Agro Napló",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T11:01:00+00:00"
+    },
+    {
+      "id": "8c3c4ca6a3c22c0c",
+      "title": "Itt a rendelet: ide fizethetnek a gazdák januártól",
+      "link": "https://www.agrarszektor.hu/szabalyozas/20261217/itt-a-rendelet-ide-fizethetnek-a-gazdak-januartol-66404",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "Közlemény / jogszabály",
+      "source_type": "portál",
+      "published_at": "2026-12-17T10:59:00+00:00"
+    },
+    {
+      "id": "7d7a74a4c88b4af5",
+      "title": "A talaj megújítása hozhatja el az agrárium következő forradalmát",
+      "link": "https://www.agrarszektor.hu/fenntarthatosag/20261217/a-talaj-megujitasa-hozhatja-el-az-agrarium-kovetkezo-forradalmat-66188",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T10:32:00+00:00"
+    },
+    {
+      "id": "8d270f8ba5a62cd6",
+      "title": "Az ökológiai és konvencionális posztregisztrációs kísérletek eredményei is elérhetőek",
+      "link": "https://agroforum.hu/szakcikkek/okologiai-gazdalkodas/az-okologiai-es-konvencionalis-posztregisztracios-kiserletek-eredmenyei-is-elerhetoek/",
+      "source": "Agrofórum",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T10:10:00+00:00"
+    },
+    {
+      "id": "d9bf0a74209ef0bc",
+      "title": "Takarmány is készülhetne abból, ami a biogázüzembe kerül",
+      "link": "https://magyarmezogazdasag.hu/2026/12/17/takarmany-is-keszulhetne-abbol-ami-a-biogazuzembe-kerul/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Állattenyésztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T10:08:15+00:00"
+    },
+    {
+      "id": "176b1b2841b8ef8e",
+      "title": "Olaszország: romló külkereskedelmi mérleg a zöldség-gyümölcs ágazatban",
+      "link": "https://fruitveb.hu/olaszorszag-romlo-kulkereskedelmi-merleg-a-zoldseg-gyumolcs-agazatban/",
+      "source": "FruitVeB",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-12-17T10:01:00+00:00"
+    },
+    {
+      "id": "6b46c3fd8f0fac4a",
+      "title": "Ami karácsonykor jön Magyarországon, olyan több mint 50 éve nem volt",
+      "link": "https://www.agrarszektor.hu/noveny/20261217/ami-karacsonykor-jon-magyarorszagon-olyan-tobb-mint-50-eve-nem-volt-66393",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T09:31:00+00:00"
+    },
+    {
+      "id": "b7accc9d33fed8ef",
+      "title": "Pánik Fejér megyében: elrendelték a korlátozásokat",
+      "link": "https://www.agrarszektor.hu/allat/20261217/panik-fejer-megyeben-elrendeltek-a-korlatozasokat-66392",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T08:44:00+00:00"
+    },
+    {
+      "id": "0b9eb7206c767cbc",
+      "title": "Nem akármit tettek őseink a savanyított káposzta alá, hihetetlen ez a rafináltság",
+      "link": "https://agroforum.hu/agrarhirek/eletmod-gasztronomia/nem-akarmit-tettek-oseink-a-savanyitott-kaposzta-ala-hihetetlen-ez-a-rafinaltsag/",
+      "source": "Agrofórum",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T08:10:00+00:00"
+    },
+    {
+      "id": "5c3130b602efe5f7",
+      "title": "Az idősödő kutyák egyre jobban ragaszkodhatnak gazdájukhoz",
+      "link": "https://magyarmezogazdasag.hu/2026/12/17/idoskorban-fontosabba-valhat-a-gazda/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T08:08:53+00:00"
+    },
+    {
+      "id": "835c77a8ae904c4b",
+      "title": "Óriási változás a magyar földeken: ezek a növények menthetik meg a talajt a szárazságban",
+      "link": "https://agronaplo.hu/agrarhirek/20261217/oriasi-valtozas-a-magyar-foldeken-ezek-a-novenyek-menthetik-meg-a-talajt-a-szarazsagban-41612",
+      "source": "Agro Napló",
+      "category": "Időjárás és vízgazdálkodás",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T08:02:00+00:00"
+    },
+    {
+      "id": "272db2d786c5f9d9",
+      "title": "Ukrajna: farmcsődök fenyegetik a tavaszi vetési időszakot",
+      "link": "https://fruitveb.hu/ukrajna-farmcsodok-fenyegetik-a-tavaszi-vetesi-idoszakot/",
+      "source": "FruitVeB",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-12-17T08:01:00+00:00"
+    },
+    {
+      "id": "d4400c25ff2c1660",
+      "title": "Drámai számok Magyarországról: alig van nálunk rosszabbul teljesítő állam",
+      "link": "https://www.agrarszektor.hu/agrarpenzek/20261217/dramai-szamok-magyarorszagrol-alig-van-nalunk-rosszabbul-teljesito-allam-66379",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T08:01:00+00:00"
+    },
+    {
+      "id": "7de8e72bcf558634",
+      "title": "Nem várt fordulat a kiszáradó magyar vidéken: megmenekülhet a pusztulástól?",
+      "link": "https://www.agrarszektor.hu/noveny/20261217/nem-vart-fordulat-a-kiszarado-magyar-videken-megmenekulhet-a-pusztulastol-66382",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T07:43:00+00:00"
+    },
+    {
+      "id": "b5bfd8a85118725a",
+      "title": "Durva időjárás jön: figyelmeztetést adtak ki erre a 10 megyére",
+      "link": "https://www.agrarszektor.hu/noveny/20261217/durva-idojaras-jon-figyelmeztetest-adtak-ki-erre-a-10-megyere-66390",
+      "source": "Agrárszektor",
+      "category": "Időjárás és vízgazdálkodás",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T07:12:00+00:00"
+    },
+    {
+      "id": "2a8660b076f0aac4",
+      "title": "2027 lehet a történelem legforróbb éve?",
+      "link": "https://mezohir.hu/2026/12/17/2027-ben-minden-eddiginel-nagyobb-melegrekord-johet/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T07:11:00+00:00"
+    },
+    {
+      "id": "3e8c13fd5364afc7",
+      "title": "Vigyázzunk, mert a téli kullancs a hideg időszakban is aktív marad",
+      "link": "https://agroforum.hu/szakcikkek/novenyvedelem-szakcikkek/vigyazzunk-mert-a-teli-kullancs-a-hideg-idoszakban-is-aktiv-marad/",
+      "source": "Agrofórum",
+      "category": "Növényvédelem",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T07:10:00+00:00"
+    },
+    {
+      "id": "bdcf9ee2cba1b968",
+      "title": "Mikor érdemes dióféléket enni a vércukorszint szempontjából?",
+      "link": "https://magyarmezogazdasag.hu/2026/12/17/mikor-erdemes-diofeleket-enni-a-vercukorszint-szempontjabol/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T07:07:41+00:00"
+    },
+    {
+      "id": "f6571cb1cc7e1860",
+      "title": "Friss! Agrárszektor időjárás előrejelzés: 2026.12.17. csütörtök",
+      "link": "https://www.agrarszektor.hu/noveny/20261217/friss-agrarszektor-idojaras-elorejelzes-20261217-csutortok-66391",
+      "source": "Agrárszektor",
+      "category": "Időjárás és vízgazdálkodás",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T06:45:04+00:00"
+    },
+    {
+      "id": "8c8723322e6d26be",
+      "title": "Új utak a kukoricatermesztésben: a koraiság előnye és drasztikus tőszámcsökkentés",
+      "link": "https://agroforum.hu/szakcikkek/novenytermesztes-szakcikkek/uj-utak-a-kukoricatermesztesben-a-koraisag-elonye-es-drasztikus-toszamcsokkentes/",
+      "source": "Agrofórum",
+      "category": "Növénytermesztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T06:10:00+00:00"
+    },
     {
       "id": "a0f7dc3770d9d9b1",
       "title": "Rekordot döntött a nyugat-nílusi vírus terjedése Európában",
@@ -11,6 +271,16 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-17T06:06:53+00:00"
+    },
+    {
+      "id": "06c01ea0b4943fb1",
+      "title": "Szupernövényeket fejlesztenek a kutatók: jönnek a földek új sztárjai?",
+      "link": "https://www.agrarszektor.hu/innovacio/20261217/szupernovenyeket-fejlesztenek-a-kutatok-jonnek-a-foldek-uj-sztarjai-66373",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-17T06:01:00+00:00"
     },
     {
       "id": "050d62b1d3e85ba9",
@@ -203,16 +473,6 @@
       "published_at": "2026-12-16T14:39:44+00:00"
     },
     {
-      "id": "bb5db9f400cf6e8b",
-      "title": "Mi történik a balatoni horgászjegyekkel? Százmilliók tűntek el",
-      "link": "https://www.agrarszektor.hu/szabalyozas/20261216/mi-tortenik-a-balatoni-horgaszjegyekkel-szazmilliok-tuntek-el-66370",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T14:27:00+00:00"
-    },
-    {
       "id": "051871a237c7f5c6",
       "title": "10 évvel a kihalása után tért vissza egy varangy, de ezúttal végleg eltűnhet",
       "link": "https://magyarmezogazdasag.hu/2026/12/16/10-evvel-a-kihalasa-utan-tert-vissza-egy-varangy-de-ezuttal-vegleg-eltunhet/",
@@ -233,16 +493,6 @@
       "published_at": "2026-12-16T14:02:00+00:00"
     },
     {
-      "id": "ede71fa79ff11449",
-      "title": "Lecsapott a hatóság a baranyai kertészetekre: durva csalásra derült fény",
-      "link": "https://www.agrarszektor.hu/vallalkozas/20261216/lecsapott-a-hatosag-a-baranyai-kerteszetekre-durva-csalasra-derult-feny-66365",
-      "source": "Agrárszektor",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T13:27:00+00:00"
-    },
-    {
       "id": "0f357b22672c2866",
       "title": "A hiedelmekkel ellentétben igen hasznos ez a csendes vadász",
       "link": "https://agroforum.hu/szakcikkek/figyelmebe-ajanljuk/a-hiedelmekkel-ellentetben-igen-hasznos-ez-a-csendes-vadasz/",
@@ -253,26 +503,6 @@
       "published_at": "2026-12-16T13:10:00+00:00"
     },
     {
-      "id": "052f83d4b981889a",
-      "title": "Búcsúzhatnak a téltől: az idei december nagyon más lesz, mint eddig",
-      "link": "https://www.agrarszektor.hu/noveny/20261216/bucsuzhatnak-a-teltol-az-idei-december-nagyon-mas-lesz-mint-eddig-66381",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T12:58:00+00:00"
-    },
-    {
-      "id": "3fb1c8e53e15bbb4",
-      "title": "Mégsem olyan rossz a helyzet? Előkelő helyre kerültek a magyar gazdák",
-      "link": "https://www.agrarszektor.hu/noveny/20261216/megsem-olyan-rossz-a-helyzet-elokelo-helyre-kerultek-a-magyar-gazdak-66374",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T12:32:00+00:00"
-    },
-    {
       "id": "a7e14c0e8d35c20a",
       "title": "Hatalmas bezárási hullám jöhet Magyarországon: több száz benzinkút van veszélyben",
       "link": "https://agronaplo.hu/agrarhirek/20261216/hatalmas-bezarasi-hullam-johet-magyarorszagon-tobb-szaz-benzinkut-van-veszelyben-41607",
@@ -281,16 +511,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-16T12:31:00+00:00"
-    },
-    {
-      "id": "0dd330e83e8e25cd",
-      "title": "A napraforgó maradhat hosszú távon a hazai vetésszerkezet egyik erős pillére",
-      "link": "https://www.agrarszektor.hu/agrofokusz/20261216/a-napraforgo-maradhat-hosszu-tavon-a-hazai-vetesszerkezet-egyik-eros-pillere-66377",
-      "source": "Agrárszektor",
-      "category": "Növénytermesztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T12:05:00+00:00"
     },
     {
       "id": "6f794c1c941eb5bc",
@@ -323,16 +543,6 @@
       "published_at": "2026-12-16T11:41:00+00:00"
     },
     {
-      "id": "711e3ffd41fa8509",
-      "title": "Razziát indítottak itthon: sokaknál megjelenhet a hatóság december 31-ig",
-      "link": "https://www.agrarszektor.hu/elelmiszer/20261216/razziat-inditottak-itthon-sokaknal-megjelenhet-a-hatosag-december-31-ig-66372",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T11:27:00+00:00"
-    },
-    {
       "id": "aacb465e5ed86ba7",
       "title": "Fogy a magyar termőföld, ma változhatnak a szabályok",
       "link": "https://mezohir.hu/2026/12/16/mezogazdasag-valtoznak-a-termofold-szabalyai/",
@@ -351,16 +561,6 @@
       "content_type": "",
       "source_type": "hivatalos",
       "published_at": "2026-12-16T10:45:01+00:00"
-    },
-    {
-      "id": "084f29790770c634",
-      "title": "Komoly bírságot kapott a magyar baromfióriás - mégsem nyaralás a csirkék élete?",
-      "link": "https://www.agrarszektor.hu/vallalkozas/20261216/komoly-birsagot-kapott-a-magyar-baromfiorias-megsem-nyaralas-a-csirkek-elete-66375",
-      "source": "Agrárszektor",
-      "category": "Állattenyésztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T10:28:00+00:00"
     },
     {
       "id": "b68ee0a68b56e817",
@@ -423,16 +623,6 @@
       "published_at": "2026-12-16T09:42:35+00:00"
     },
     {
-      "id": "01624bb398811d13",
-      "title": "Kiderült az igazság: ez az ország árasztja el a sajttal, vajjal Európát",
-      "link": "https://www.agrarszektor.hu/elelmiszer/20261216/kiderult-az-igazsag-ez-az-orszag-arasztja-el-a-sajttal-vajjal-europat-66361",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T08:46:00+00:00"
-    },
-    {
       "id": "38d3c418000af998",
       "title": "Átlapátolta a szomszéd a havat az én telkemre – joga volt hozzá? A válasz meglepő",
       "link": "https://agroforum.hu/agrarhirek/eletmod-gasztronomia/atlapatolta-a-szomszed-a-havat-az-en-telkemre-joga-volt-hozza-a-valasz-meglepo/",
@@ -473,16 +663,6 @@
       "published_at": "2026-12-16T08:01:00+00:00"
     },
     {
-      "id": "1ac6dbfad36f33f2",
-      "title": "Súlyos politikai botrány robbant ki: azonnali hatállyal menesztették a minisztert",
-      "link": "https://www.agrarszektor.hu/szabalyozas/20261216/sulyos-politikai-botrany-robbant-ki-azonnali-hatallyal-menesztettek-a-minisztert-66368",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T08:01:00+00:00"
-    },
-    {
       "id": "40916fdf2b0cddb8",
       "title": "Jégpáncél és tavaszias meleg, kettészakad az ország",
       "link": "https://mezohir.hu/2026/12/16/mezogazdasag-szelsoseges-decemberi-idojaras-varhato/",
@@ -503,16 +683,6 @@
       "published_at": "2026-12-16T07:11:00+00:00"
     },
     {
-      "id": "191a1c6909b26308",
-      "title": "Egyedi alkatrészekből rakta össze minden idők legerősebb traktorát az ügyeskezű gazda",
-      "link": "https://agroforum.hu/agrarhirek/gepinfo/egyedi-alkatreszekbol-rakta-ossze-minden-idok-legerosebb-traktorat-az-ugyeskezu-gazda/",
-      "source": "Agrofórum",
-      "category": "Gépesítés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T07:10:00+00:00"
-    },
-    {
       "id": "74e7fb083a79c6db",
       "title": "A pangdahaj Ázsia különleges gasztrocsodája és az énekesek gyógynövénye",
       "link": "https://magyarmezogazdasag.hu/2026/12/16/a-pangdahaj-azsia-kulonleges-gasztrocsodaja-es-az-enekesek-gyogynovenye/",
@@ -523,36 +693,6 @@
       "published_at": "2026-12-16T07:02:30+00:00"
     },
     {
-      "id": "b325c1a11d2a55d6",
-      "title": "Miért ültessük a paradicsomot mélyre és gyümölcsfák közé?",
-      "link": "https://agroforum.hu/szakcikkek/zoldseg/miert-ultessuk-a-paradicsomot-melyre-es-gyumolcsfak-koze/",
-      "source": "Agrofórum",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T06:10:00+00:00"
-    },
-    {
-      "id": "d986cdaf5b89faff",
-      "title": "Jobban védik a francia nyájakat",
-      "link": "https://magyarmezogazdasag.hu/2026/12/16/jobban-vedik-a-francia-nyajakat/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T06:03:27+00:00"
-    },
-    {
-      "id": "07f65c1dab0482a1",
-      "title": "Miért hullik le a karácsonyfa tűlevele már az ünnepek előtt?",
-      "link": "https://agroforum.hu/szakcikkek/figyelmebe-ajanljuk/miert-hullik-le-a-karacsonyfa-tulevele-mar-az-unnepek-elott/",
-      "source": "Agrofórum",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-16T04:40:00+00:00"
-    },
-    {
       "id": "c096bd2b795e0040",
       "title": "Egy zuzmó génje segíthet az aszály sújtotta búzán",
       "link": "https://mezohir.hu/2026/12/16/mezogazdasag-uj-remeny-aszaly-ellen/",
@@ -561,26 +701,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-16T04:34:00+00:00"
-    },
-    {
-      "id": "601d74bf7a6d3542",
-      "title": "A citrusfélék családjának titkai: ki kinek a rokona?",
-      "link": "https://magyarmezogazdasag.hu/2026/12/15/a-citrusfelek-csaladjanak-titkai-ki-kinek-a-rokona/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-15T21:02:07+00:00"
-    },
-    {
-      "id": "038e3ebfb4facf31",
-      "title": "Az ősz ajándéka: új fa a kertben",
-      "link": "https://magyarmezogazdasag.hu/2026/12/15/az-osz-ajandeka-uj-fa-a-kertben/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-15T20:02:19+00:00"
     },
     {
       "id": "bcf05a3adc781180",
@@ -843,46 +963,6 @@
       "published_at": "2026-12-14T08:01:00+00:00"
     },
     {
-      "id": "aaf630eb46ba283c",
-      "title": "Fillérekbe kerül ez a hazai hal: a magyarok alig veszik, a szomszédban viszont elkapkodják",
-      "link": "https://agronaplo.hu/agrarhirek/20261214/fillerekbe-kerul-ez-a-hazai-hal-a-magyarok-alig-veszik-a-szomszedban-viszont-elkapkodjak-41594",
-      "source": "Agro Napló",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-14T07:57:00+00:00"
-    },
-    {
-      "id": "86f497a500555103",
-      "title": "Más borokat iszunk majd a jövőben?",
-      "link": "https://mezohir.hu/2026/12/14/mezogazdasag-uj-iranyok-a-boraszatban/",
-      "source": "Mezőhír",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-14T07:11:00+00:00"
-    },
-    {
-      "id": "1ecf614626c11c6c",
-      "title": "Egy kanál termőföldben egész világ rejtőzik",
-      "link": "https://mezohir.hu/2026/12/14/mezogazdasag-a-talajelet-rejtett-vilaga/",
-      "source": "Mezőhír",
-      "category": "Növénytermesztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-14T04:34:00+00:00"
-    },
-    {
-      "id": "70fc03017a2402c5",
-      "title": "Cégek is vásárolhatnak majd magyar termőföldet?",
-      "link": "https://mezohir.hu/2026/12/13/mezogazdasag-valtozhat-a-termofold-szabalyozasa/",
-      "source": "Mezőhír",
-      "category": "Növénytermesztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-13T13:34:00+00:00"
-    },
-    {
       "id": "ad8a2461bb1a94c5",
       "title": "TECH: mag nélküli snack paprikák több színben",
       "link": "https://fruitveb.hu/tech-mag-nelkuli-snack-paprikak-tobb-szinben/",
@@ -981,36 +1061,6 @@
       "content_type": "",
       "source_type": "szakmai",
       "published_at": "2026-12-10T08:01:00+00:00"
-    },
-    {
-      "id": "4f91dd451851a06d",
-      "title": "A zöldborsó 2026. évi szezonértékelése / Hungary: The 2026 Green Peas Season in Review",
-      "link": "https://fruitveb.hu/a-zoldborso-2026-evi-szezonertekelese-hungary-the-2026-green-peas-season-in-review/",
-      "source": "FruitVeB",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "szakmai",
-      "published_at": "2026-12-10T07:26:43+00:00"
-    },
-    {
-      "id": "04741a63c1b30eac",
-      "title": "A csemegekukorica 2026. évi szezonértékelése / Hungary: The 2026 Sweet Corn Season in Review",
-      "link": "https://fruitveb.hu/a-csemegekukorica-2026-evi-szezonertekelese-hungary-the-2026-sweet-corn-season-in-review/",
-      "source": "FruitVeB",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "szakmai",
-      "published_at": "2026-12-10T07:20:40+00:00"
-    },
-    {
-      "id": "2f351d065f1243d1",
-      "title": "Görögország: Kína megnyitotta piacát a görög cseresznye előtt",
-      "link": "https://fruitveb.hu/gorogorszag-kina-megnyitotta-piacat-a-gorog-cseresznye-elott/",
-      "source": "FruitVeB",
-      "category": "Kertészet",
-      "content_type": "Piaci adat",
-      "source_type": "szakmai",
-      "published_at": "2026-12-09T12:01:00+00:00"
     },
     {
       "id": "08885c1724eb69f2",
@@ -1141,16 +1191,6 @@
       "content_type": "Esemény / képzés",
       "source_type": "szakmai",
       "published_at": "2026-11-25T15:23:05+00:00"
-    },
-    {
-      "id": "92091940302e19f4",
-      "title": "A KAP Nemzeti Irányító Hatóság 122/2026. számú közleménye a Mezőgazdasági kockázatkezelési rendszer (MKR II. pillér): Díjtámogatott mezőgazdasági biztosítás pályázati felhívás kapcsán a támogatás intenzitásáról",
-      "link": "https://kap.gov.hu/news/2026-11-25/100249/kap-nemzeti-iranyito-hatosag-1222026.-szamu-kozlemenye-mezogazdasagi",
-      "source": "KAP portál",
-      "category": "Támogatások és pályázatok",
-      "content_type": "Pályázat / támogatás",
-      "source_type": "hivatalos",
-      "published_at": "2026-11-25T09:02:49+00:00"
     },
     {
       "id": "28bf5f7e6604301b",
