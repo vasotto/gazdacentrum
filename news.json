@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-18T21:58:00.553132+00:00",
-  "item_count": 141,
+  "generated_at": "2026-12-19T05:08:46.989375+00:00",
+  "item_count": 140,
   "items": [
+    {
+      "id": "651fdb3a20cbf9c0",
+      "title": "Lassulhat a baromfitermelés növekedése",
+      "link": "https://magyarmezogazdasag.hu/2026/12/19/lassulhat-a-baromfitermeles-novekedese/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Állattenyésztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-19T06:03:07+00:00"
+    },
+    {
+      "id": "8485da1db245698e",
+      "title": "Indul a karácsonyi roham: letarolhatja ez az élelmiszer a magyar piacokat",
+      "link": "https://www.agrarszektor.hu/elelmiszer/20261219/indul-a-karacsonyi-roham-letarolhatja-ez-az-elelmiszer-a-magyar-piacokat-66344",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "Piaci adat",
+      "source_type": "portál",
+      "published_at": "2026-12-19T04:59:00+00:00"
+    },
+    {
+      "id": "6c41b1db3ffeecb6",
+      "title": "Téli melegrekord küszöbén áll Magyarország",
+      "link": "https://mezohir.hu/2026/12/19/mezogazdasag-melegrekord-dolhet-meg-decemberben/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-19T04:34:00+00:00"
+    },
     {
       "id": "4c32c6dca2e83299",
       "title": "Dinnyét és uborkát pusztító zárlati károsító jelent meg Görögországban",
@@ -367,7 +397,7 @@
       "title": "A kert ízei: Ehető ajándékok saját termesztésű növényekből",
       "link": "https://magyarmezogazdasag.hu/2026/12/18/a-kert-izei-eheto-ajandekok-sajat-termesztesu-novenyekbol/",
       "source": "Magyar Mezőgazdaság",
-      "category": "Növénytermesztés",
+      "category": "Kertészet",
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-18T08:30:41+00:00"
@@ -463,16 +493,6 @@
       "published_at": "2026-12-18T06:10:00+00:00"
     },
     {
-      "id": "57dd7b819c2e5a09",
-      "title": "Érdekes jóslat érkezett: teljesen átalakulhat a növénytermesztés 2035-ig",
-      "link": "https://www.agrarszektor.hu/noveny/20261218/erdekes-joslat-erkezett-teljesen-atalakulhat-a-novenytermesztes-2035-ig-66396",
-      "source": "Agrárszektor",
-      "category": "Növénytermesztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-18T06:01:00+00:00"
-    },
-    {
       "id": "8058172cc3f88e85",
       "title": "Lucfenyő, ezüstfenyő vagy nordmann: melyik karácsonyfa bírja legtovább a lakásban?",
       "link": "https://agroforum.hu/szakcikkek/figyelmebe-ajanljuk/melyik-karacsonyfa-birja-legtovabb-a-lakasban/",
@@ -521,16 +541,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-17T20:03:41+00:00"
-    },
-    {
-      "id": "3d2fd44884e3f893",
-      "title": "Nem a legtöbb tejet adó tehén a leggazdaságosabb",
-      "link": "https://magyarmezogazdasag.hu/2026/12/17/nem-a-legtobb-tejet-ado-tehen-a-leggazdasagosabb/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Állattenyésztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-17T19:11:26+00:00"
     },
     {
       "id": "8c7493f7a7ba67db",
@@ -613,16 +623,6 @@
       "published_at": "2026-12-17T13:32:00+00:00"
     },
     {
-      "id": "20c2e96ef8d00ff5",
-      "title": "Méhek téli kezelése oxálsavval: Mikor és hogyan kell elvégezni?",
-      "link": "https://agroforum.hu/szakcikkek/allattenyesztes-szakcikkek/mehek-teli-kezelese-oxalsavval-mikor-es-hogyan-kell-elvegezni/",
-      "source": "Agrofórum",
-      "category": "Állattenyésztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-17T13:10:00+00:00"
-    },
-    {
       "id": "e91182bc24c9d45a",
       "title": "Megszavazták a földtörvényt, könnyítést kapnak a gazdák",
       "link": "https://mezohir.hu/2026/12/17/mezogazdasag-elfogadtak-a-foldtorveny-modositasat/",
@@ -671,16 +671,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-17T11:01:00+00:00"
-    },
-    {
-      "id": "8d270f8ba5a62cd6",
-      "title": "Az ökológiai és konvencionális posztregisztrációs kísérletek eredményei is elérhetőek",
-      "link": "https://agroforum.hu/szakcikkek/okologiai-gazdalkodas/az-okologiai-es-konvencionalis-posztregisztracios-kiserletek-eredmenyei-is-elerhetoek/",
-      "source": "Agrofórum",
-      "category": "Ökológiai gazdálkodás",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-17T10:10:00+00:00"
     },
     {
       "id": "176b1b2841b8ef8e",
