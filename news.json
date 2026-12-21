@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-20T21:35:16.031973+00:00",
-  "item_count": 147,
+  "generated_at": "2026-12-21T05:37:22.929368+00:00",
+  "item_count": 144,
   "items": [
+    {
+      "id": "faad5813291a960a",
+      "title": "Három évig tárolható fagyasztott sertéshús miatt robbant ki vita Romániában",
+      "link": "https://magyarmezogazdasag.hu/2026/12/21/harom-evig-tarolhato-fagyasztott-serteshus-miatt-robbant-ki-vita-romaniaban/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Állattenyésztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-21T06:06:26+00:00"
+    },
+    {
+      "id": "d1a16e8b27e32163",
+      "title": "Százmilliárdokat buktak a magyar gazdák, sokaknak ez lesz az utolsó szezonuk",
+      "link": "https://www.agrarszektor.hu/noveny/20261221/szazmilliardokat-buktak-a-magyar-gazdak-sokaknak-ez-lesz-az-utolso-szezonuk-66339",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-21T04:59:00+00:00"
+    },
+    {
+      "id": "e0fab930312bedaf",
+      "title": "Januártól változhat a vízügyi engedélyek díjfizetése",
+      "link": "https://mezohir.hu/2026/12/21/mezogazdasag-valtozhat-a-vizugyi-engedelyezes/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-21T04:34:00+00:00"
+    },
+    {
+      "id": "6fbcb19f3ee8833e",
+      "title": "AgroVIRTUS: nyolc év után az Agrárszektor színpadán",
+      "link": "https://www.agrarszektor.hu/agrofokusz/20261221/agrovirtus-nyolc-ev-utan-az-agrarszektor-szinpadan-66424",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-21T04:00:00+00:00"
+    },
+    {
+      "id": "694353d3932f5a3c",
+      "title": "Új kombájn a következő szezonra? Most extra felszereltséggel rendelheti meg",
+      "link": "https://www.agrarszektor.hu/agrofokusz/20261221/uj-kombajn-a-kovetkezo-szezonra-most-extra-felszereltseggel-rendelheti-meg-66402",
+      "source": "Agrárszektor",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-21T04:00:00+00:00"
+    },
     {
       "id": "b55bc3ccd4b9a9b0",
       "title": "Kerceréce – a vizek különleges bukórécéje",
@@ -161,16 +211,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-20T14:07:00+00:00"
-    },
-    {
-      "id": "a45442b9725509d8",
-      "title": "Figyelmeztetik a horgászokat: szigorú szabályok lépnek életbe január 1-től",
-      "link": "https://agronaplo.hu/agrarhirek/20261220/figyelmeztetik-a-horgaszokat-szigoru-szabalyok-lepnek-eletbe-januar-1-tol-41630",
-      "source": "Agro Napló",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-20T13:51:00+00:00"
     },
     {
       "id": "457d873cd8e5c7bb",
@@ -393,16 +433,6 @@
       "published_at": "2026-12-19T17:34:00+00:00"
     },
     {
-      "id": "41e762b0616c21f7",
-      "title": "Megjött a friss előrejelzés: eldőlt a karácsony sorsa, erre nem sokan számítottak",
-      "link": "https://www.agrarszektor.hu/noveny/20261219/megjott-a-friss-elorejelzes-eldolt-a-karacsony-sorsa-erre-nem-sokan-szamitottak-66443",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T17:08:00+00:00"
-    },
-    {
       "id": "df48c10d1be25249",
       "title": "Új lendületet kaphat az európai agrárrobotizáció",
       "link": "https://mezohir.hu/2026/12/19/agrartechnika-uj-lenduletet-kaphat-a-robotizacio/",
@@ -413,16 +443,6 @@
       "published_at": "2026-12-19T16:34:00+00:00"
     },
     {
-      "id": "791ce8f4380cafd4",
-      "title": "Vigyázz, milyen lazacot veszel a boltban: kemény problémákra figyelmeztetnek",
-      "link": "https://www.agrarszektor.hu/elelmiszer/20261219/vigyazz-milyen-lazacot-veszel-a-boltban-kemeny-problemakra-figyelmeztetnek-66438",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T16:02:00+00:00"
-    },
-    {
       "id": "5045ec6f3bce1d9d",
       "title": "Ezt eszi szinte mindenki karácsonykor Magyarországon: kevesen ismerik az ünnepi fogások valódi történetét",
       "link": "https://agronaplo.hu/agrarhirek/20261219/ezt-eszi-szinte-mindenki-karacsonykor-magyarorszagon-kevesen-ismerik-az-unnepi-fogasok-valodi-tortenetet-41626",
@@ -431,26 +451,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-19T16:01:00+00:00"
-    },
-    {
-      "id": "7bf6e21a6ad3c9c0",
-      "title": "Súlyos bírság jár ezért ezért Magyarországon: sokan nem is tudnak róla",
-      "link": "https://www.agrarszektor.hu/allat/20261219/sulyos-birsag-jar-ezert-ezert-magyarorszagon-sokan-nem-is-tudnak-rola-66437",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T15:06:00+00:00"
-    },
-    {
-      "id": "6df06d56bd78f496",
-      "title": "Hatmilliárd eurós termelési veszteség a francia mezőgazdaságban",
-      "link": "https://magyarmezogazdasag.hu/2026/12/19/hatmilliard-euros-termelesi-veszteseg-a-francia-mezogazdasagban/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Növénytermesztés",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T14:13:17+00:00"
     },
     {
       "id": "3649be580e2f60d2",
@@ -481,26 +481,6 @@
       "content_type": "Piaci adat",
       "source_type": "portál",
       "published_at": "2026-12-19T11:41:00+00:00"
-    },
-    {
-      "id": "0814586ca7ea29eb",
-      "title": "Utcakanyon-hatás és légszennyezés",
-      "link": "https://agroforum.hu/agrarhirek/kornyezetvedelem/utcakanyon-hatas-es-legszennyezes/",
-      "source": "Agrofórum",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T10:10:00+00:00"
-    },
-    {
-      "id": "e7748979ee0bf8ac",
-      "title": "Miért ültettek nagyapáink olyan fákat a házukhoz, amelyeknek a gyümölcsét nem sokra tartották?",
-      "link": "https://agroforum.hu/agrarhirek/zoldseg-gyumolcs/miert-ultettek-nagyapaink-olyan-fakat-a-hazukhoz-amelyeknek-a-gyumolcset-nem-sokra-tartottak/",
-      "source": "Agrofórum",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T08:10:00+00:00"
     },
     {
       "id": "4595a504458e9158",
@@ -891,16 +871,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-17T07:11:00+00:00"
-    },
-    {
-      "id": "c1a921243ec676f2",
-      "title": "Százmilliárdokba kerülhet a Balaton vízpótlása",
-      "link": "https://mezohir.hu/2026/12/17/mezogazdasag-szazmilliardokba-kerulhet-a-balaton-vizpotlas/",
-      "source": "Mezőhír",
-      "category": "Időjárás és vízgazdálkodás",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-17T04:34:00+00:00"
     },
     {
       "id": "75be6d1629f92943",
