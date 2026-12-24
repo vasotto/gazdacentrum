@@ -1,13 +1,43 @@
 {
-  "generated_at": "2026-12-23T23:01:43.125703+00:00",
-  "item_count": 135,
+  "generated_at": "2026-12-24T06:00:44.626835+00:00",
+  "item_count": 143,
   "items": [
+    {
+      "id": "c28df0a6cc27a90d",
+      "title": "Nem lesz könnyű dolga a Tisza-kormánynak 2027-ben: súlyos problémák jöhetnek?",
+      "link": "https://www.agrarszektor.hu/vallalkozas/20261224/nem-lesz-konnyu-dolga-a-tisza-kormanynak-2027-ben-sulyos-problemak-johetnek-66299",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-24T04:58:00+00:00"
+    },
+    {
+      "id": "116631f26560a9cf",
+      "title": "A fenyő nem egyenlő a karácsonyfával: ismerje meg a tűlevelűek meglepően változatos világát!",
+      "link": "https://agroforum.hu/szakcikkek/figyelmebe-ajanljuk/a-fenyo-nem-egyenlo-a-karacsonyfaval/",
+      "source": "Agrofórum",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-24T04:40:00+00:00"
+    },
+    {
+      "id": "9f36558da7ec8939",
+      "title": "Egy év munkája kerül ma a karácsonyi asztalra",
+      "link": "https://mezohir.hu/2026/12/24/mezogazdasag-karacsony-az-unnepi-asztalon/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-24T04:34:00+00:00"
+    },
     {
       "id": "6042e3f380a3a80a",
       "title": "Ahol a karácsonyfákat nevelik",
       "link": "https://magyarmezogazdasag.hu/2026/12/23/ahol-a-karacsonyfakat-nevelik/",
       "source": "Magyar Mezőgazdaság",
-      "category": "Növénytermesztés",
+      "category": "Növényvédelem",
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-23T20:08:39+00:00"
@@ -71,16 +101,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-23T16:28:00+00:00"
-    },
-    {
-      "id": "63e5807ec56d2880",
-      "title": "Karácsonyi lakoma maradék nélkül: így mentsd meg az ünnepi fogásokat",
-      "link": "https://www.agrarszektor.hu/metszet/20261223/karacsonyi-lakoma-maradek-nelkul-igy-mentsd-meg-az-unnepi-fogasokat-66330",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-23T15:32:00+00:00"
     },
     {
       "id": "8e6e24ad46bcd7f1",
@@ -393,16 +413,6 @@
       "published_at": "2026-12-22T19:01:08+00:00"
     },
     {
-      "id": "62034dbbb779c448",
-      "title": "Ha szereted a halat, akkor van egy jó hírünk",
-      "link": "https://www.agrarszektor.hu/elelmiszer/20261222/ha-szereted-a-halat-akkor-van-egy-jo-hirunk-66494",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-22T18:34:00+00:00"
-    },
-    {
       "id": "9235cf15b79f3a74",
       "title": "Te is fagyasztott zöldséget veszel? Megdőlt a tévhit, még a frisset is lekörözheti",
       "link": "https://agronaplo.hu/agrarhirek/20261222/te-is-fagyasztott-zoldseget-veszel-megdolt-a-tevhit-meg-a-frisset-is-lekorozheti-41641",
@@ -503,16 +513,6 @@
       "published_at": "2026-12-22T09:55:28+00:00"
     },
     {
-      "id": "2f2e9e6751c3768b",
-      "title": "Ideális karácsonyfát vett a szobájához képest? Mérettáblázaton ellenőrizheti",
-      "link": "https://agroforum.hu/agrarhirek/eletmod-gasztronomia/idealis-karacsonyfat-vett-a-szobajahoz-kepest-merettablazaton-ellenorizheti/",
-      "source": "Agrofórum",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-22T08:10:00+00:00"
-    },
-    {
       "id": "37634d94ee84bf13",
       "title": "Hatalmas bajban a magyar állattartók: sorra zárnak be a gazdaságok",
       "link": "https://agronaplo.hu/agrarhirek/20261222/hatalmas-bajban-a-magyar-allattartok-sorra-zarnak-be-a-gazdasagok-41636",
@@ -541,16 +541,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-22T07:11:00+00:00"
-    },
-    {
-      "id": "a405cbe4599fe1d3",
-      "title": "Hogyan védekezhet a növénytermesztés a hőség és az aszály ellen?",
-      "link": "https://agroforum.hu/szakcikkek/novenytermesztes-szakcikkek/hogyan-vedekezhet-a-novenytermesztes-a-hoseg-es-az-aszaly-ellen/",
-      "source": "Agrofórum",
-      "category": "Növénytermesztés",
-      "content_type": "Gyakorlati útmutató",
-      "source_type": "portál",
-      "published_at": "2026-12-22T06:10:00+00:00"
     },
     {
       "id": "3043e26e4aef8f52",
@@ -733,16 +723,6 @@
       "published_at": "2026-12-19T17:34:00+00:00"
     },
     {
-      "id": "df48c10d1be25249",
-      "title": "Új lendületet kaphat az európai agrárrobotizáció",
-      "link": "https://mezohir.hu/2026/12/19/agrartechnika-uj-lenduletet-kaphat-a-robotizacio/",
-      "source": "Mezőhír",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-19T16:34:00+00:00"
-    },
-    {
       "id": "5045ec6f3bce1d9d",
       "title": "Ezt eszi szinte mindenki karácsonykor Magyarországon: kevesen ismerik az ünnepi fogások valódi történetét",
       "link": "https://agronaplo.hu/agrarhirek/20261219/ezt-eszi-szinte-mindenki-karacsonykor-magyarorszagon-kevesen-ismerik-az-unnepi-fogasok-valodi-tortenetet-41626",
@@ -821,6 +801,16 @@
       "content_type": "Piaci adat",
       "source_type": "szakmai",
       "published_at": "2026-12-18T12:01:00+00:00"
+    },
+    {
+      "id": "55073f0f2c63a45a",
+      "title": "Agrárválság: a megoldások egy része már ott van a magyar gazdák kezében",
+      "link": "https://biokutatas.hu/hir/agrarvalsag-a-megoldasok-egy-resze-mar-ott-van-a-magyar-gazdak-kezeben/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-12-18T10:58:25+00:00"
     },
     {
       "id": "f433e1c2b9d6640b",
@@ -1153,6 +1143,46 @@
       "published_at": "2026-12-01T08:28:15+00:00"
     },
     {
+      "id": "06551c37285fff4b",
+      "title": "SOILRES – nemzeti munkacsoport találkozó",
+      "link": "https://biokutatas.hu/hir/soilres-nemzeti-munkacsoport-talalkozo/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "Esemény / képzés",
+      "source_type": "szakmai",
+      "published_at": "2026-11-30T10:01:55+00:00"
+    },
+    {
+      "id": "6e3277e55de89890",
+      "title": "Ökológiai és regeneratív gazdálkodás: hol vannak a határok és a kapcsolódási pontok",
+      "link": "https://biokutatas.hu/hir/okologiai-es-regenerativ-gazdalkodas-hol-vannak-a-hatarok-es-a-kapcsolodasi-pontok/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-11-30T08:44:50+00:00"
+    },
+    {
+      "id": "9b5f94154e7be26c",
+      "title": "ÖMKi Ágazati Konferencia 2027",
+      "link": "https://biokutatas.hu/rendezvenyek/agazati-konferencia/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "Esemény / képzés",
+      "source_type": "szakmai",
+      "published_at": "2026-11-25T15:23:05+00:00"
+    },
+    {
+      "id": "28bf5f7e6604301b",
+      "title": "SOILRES – Európa talajainak regenerálásáért és a jövőbiztos mezőgazdaságért",
+      "link": "https://biokutatas.hu/kutatas/soilres/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-11-24T14:37:36+00:00"
+    },
+    {
       "id": "cb72ca077bbcba1a",
       "title": "A STEYR CERVUS CVT megállíthatatlan: újabb nemzetközi díjat kapott",
       "link": "https://magtarkft.hu/a-steyr-cervus-cvt-megallithatatlan-ujabb-nemzetkozi-dijat-kapott/",
@@ -1163,6 +1193,36 @@
       "published_at": "2026-11-24T13:16:19+00:00"
     },
     {
+      "id": "217eeceaed5d472f",
+      "title": "Talajművelési gyakorlatok értékelése és talajegészségi átállás – SoilPATH",
+      "link": "https://biokutatas.hu/kutatas/soilpath/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-11-20T14:42:46+00:00"
+    },
+    {
+      "id": "8b4f77e57e84ab67",
+      "title": "Talajkímélő megoldások az ökológiai szántóföldi gazdálkodásban – Dani Mária biogazdaságában jártunk",
+      "link": "https://biokutatas.hu/hir/talajkimelo-megoldasok-az-okologiai-szantofoldi-gazdalkodasban-dani-maria-biogazdasagaban-jartunk/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-11-18T13:34:10+00:00"
+    },
+    {
+      "id": "ee607945279db051",
+      "title": "Monty Waldin és Tom Petherick: Biodinamikus kertművelés",
+      "link": "https://biokutatas.hu/kiadvany/monty-waldin-es-tom-petherick-biodinamikus-kertmuveles/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-11-17T14:15:46+00:00"
+    },
+    {
       "id": "1bc137b148195dfa",
       "title": "5 gyakori hiba a szántóföldi öntözésben",
       "link": "https://magtarkft.hu/5-gyakori-hiba-a-szantofoldi-ontozesben/",
@@ -1171,6 +1231,26 @@
       "content_type": "",
       "source_type": "ceges",
       "published_at": "2026-11-16T13:17:00+00:00"
+    },
+    {
+      "id": "c49b396268d11c51",
+      "title": "Alakítsuk együtt az európai növénynemesítés jövőjét! Felhívás kérdőív kitöltésére",
+      "link": "https://biokutatas.hu/hir/alakitsuk-egyutt-az-europai-novenynemesites-jovojet-felhivas-kerdoiv-kitoltesere/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "Kutatás / elemzés",
+      "source_type": "szakmai",
+      "published_at": "2026-11-16T08:51:56+00:00"
+    },
+    {
+      "id": "8da0261ba8379fa9",
+      "title": "Regeneratív és biodinamikus gazdálkodás a gyakorlatban – az Erdődi Biogazdaságban jártunk",
+      "link": "https://biokutatas.hu/hir/regenerativ-es-biodinamikus-gazdalkodas-a-gyakorlatban-az-erdodi-biogazdasagban-jartunk/",
+      "source": "ÖMKi",
+      "category": "Ökológiai gazdálkodás",
+      "content_type": "",
+      "source_type": "szakmai",
+      "published_at": "2026-11-13T22:26:30+00:00"
     },
     {
       "id": "73bb3e920f1820e3",
@@ -1354,7 +1434,6 @@
     }
   ],
   "errors": [
-    "ÖMKi: <urlopen error [Errno 110] Connection timed out>",
     "Agroinform: <unknown>:2:1326: not well-formed (invalid token)"
   ]
 }
