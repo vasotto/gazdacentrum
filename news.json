@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-25T13:43:53.385265+00:00",
-  "item_count": 144,
+  "generated_at": "2026-12-25T22:52:45.427492+00:00",
+  "item_count": 145,
   "items": [
+    {
+      "id": "eb72f1d1bbbb1944",
+      "title": "Tekintsünk másként a vadrózsákra",
+      "link": "https://magyarmezogazdasag.hu/2026/12/25/tekintsunk-maskent-a-vadrozsakra/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Növénytermesztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T20:05:14+00:00"
+    },
+    {
+      "id": "1adaed123d1b6cf6",
+      "title": "Főként a barkájáról ismerjük",
+      "link": "https://magyarmezogazdasag.hu/2026/12/25/fokent-a-barkajarol-ismerjuk/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T19:09:23+00:00"
+    },
+    {
+      "id": "b483b459d2b84bee",
+      "title": "Gyászol a borvilág: 63 évesen elhunyt a legendás borász",
+      "link": "https://www.agrarszektor.hu/noveny/20261225/gyaszol-a-borvilag-63-evesen-elhunyt-a-legendas-borasz-66540",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T18:27:00+00:00"
+    },
+    {
+      "id": "44e68ebf80f73343",
+      "title": "Itt az új csodanövény? Elképesztő kutatás indul Magyarországon",
+      "link": "https://www.agrarszektor.hu/agrarpenzek/20261225/itt-az-uj-csodanoveny-elkepeszto-kutatas-indul-magyarorszagon-66500",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "Kutatás / elemzés",
+      "source_type": "portál",
+      "published_at": "2026-12-25T17:27:00+00:00"
+    },
+    {
+      "id": "d560be9a288af9ae",
+      "title": "Ilyen rég volt Magyarországon: drámai változást rögzítettek a műholdak",
+      "link": "https://www.agrarszektor.hu/noveny/20261225/ilyen-reg-volt-magyarorszagon-dramai-valtozast-rogzitettek-a-muholdak-66539",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T16:03:00+00:00"
+    },
+    {
+      "id": "6a5ee480ad6a0a90",
+      "title": "Bajba kerülhet az élelmiszer-ellátás: drámai átalakulás jöhet Magyarországon",
+      "link": "https://agronaplo.hu/agrarhirek/20261225/bajba-kerulhet-az-elelmiszer-ellatas-dramai-atalakulas-johet-magyarorszagon-41652",
+      "source": "Agro Napló",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T16:01:00+00:00"
+    },
+    {
+      "id": "e75521682e4f71cc",
+      "title": "Ez egészen hihetetlen: a vízfelszínen terem a jövő takarmánya?",
+      "link": "https://www.agrarszektor.hu/fenntarthatosag/20261225/ez-egeszen-hihetetlen-a-vizfelszinen-terem-a-jovo-takarmanya-66522",
+      "source": "Agrárszektor",
+      "category": "Állattenyésztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T15:04:00+00:00"
+    },
     {
       "id": "43c6d7cdeaab62c9",
       "title": "Malabár spenót: egy különleges levélzöldség a felmelegedő klímában",
@@ -11,6 +81,16 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-25T14:07:44+00:00"
+    },
+    {
+      "id": "5911f5f65270a9b9",
+      "title": "Örömhír a magyar horgászoknak: itt tonnaszámra kerültek halak a vízbe",
+      "link": "https://www.agrarszektor.hu/allat/20261225/oromhir-a-magyar-horgaszoknak-itt-tonnaszamra-kerultek-halak-a-vizbe-66538",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-25T13:59:00+00:00"
     },
     {
       "id": "893799bb238f198d",
@@ -313,16 +393,6 @@
       "published_at": "2026-12-24T16:28:00+00:00"
     },
     {
-      "id": "699065ec43524e00",
-      "title": "Problémás húskészítményt találtak Magyarországon, senki ne egyen belőle",
-      "link": "https://www.agrarszektor.hu/elelmiszer/20261224/problemas-huskeszitmenyt-talaltak-magyarorszagon-senki-ne-egyen-belole-66527",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T14:31:00+00:00"
-    },
-    {
       "id": "204234b0ad00be70",
       "title": "A kínai ősfenyő",
       "link": "https://magyarmezogazdasag.hu/2026/12/24/a-kinai-osfenyo/",
@@ -333,16 +403,6 @@
       "published_at": "2026-12-24T14:07:36+00:00"
     },
     {
-      "id": "3a8690f5e31e0505",
-      "title": "Most érkezett a friss előrejelzés: eldőlt a szenteste sorsa, erre készülhetünk",
-      "link": "https://www.agrarszektor.hu/noveny/20261224/most-erkezett-a-friss-elorejelzes-eldolt-a-szenteste-sorsa-erre-keszulhetunk-66528",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T14:03:00+00:00"
-    },
-    {
       "id": "16e4816d75302a5e",
       "title": "Hatalmas fordulat a magyar földeken: lecserélik a megszokott növényeket a gazdák",
       "link": "https://agronaplo.hu/agrarhirek/20261224/hatalmas-fordulat-a-magyar-foldeken-lecserelik-a-megszokott-novenyeket-a-gazdak-41647",
@@ -351,26 +411,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-24T13:32:00+00:00"
-    },
-    {
-      "id": "7f9cdf53d315e5eb",
-      "title": "Komoly fordulat az ünnepi időjárásban: durva, ami a magyarokra vár ma",
-      "link": "https://www.agrarszektor.hu/noveny/20261224/komoly-fordulat-az-unnepi-idojarasban-durva-ami-a-magyarokra-var-ma-66526",
-      "source": "Agrárszektor",
-      "category": "Időjárás és vízgazdálkodás",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T13:31:00+00:00"
-    },
-    {
-      "id": "eddc37a196e7f1b3",
-      "title": "Riadót fújt itthon a hatóság: újabb területeket érint a zárlat a betegség miatt",
-      "link": "https://www.agrarszektor.hu/szabalyozas/20261224/riadot-fujt-itthon-a-hatosag-ujabb-teruleteket-erint-a-zarlat-a-betegseg-miatt-66521",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T12:32:00+00:00"
     },
     {
       "id": "133e29ee5d915239",
@@ -411,16 +451,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-24T08:10:00+00:00"
-    },
-    {
-      "id": "8f3f9d31a4baad51",
-      "title": "Mit tesz a szervezetünkkel az étcsokoládé?",
-      "link": "https://magyarmezogazdasag.hu/2026/12/24/mit-tesz-a-szervezetunkkel-az-etcsokolade/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T08:08:20+00:00"
     },
     {
       "id": "38737cd6ae90af6c",
@@ -471,16 +501,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-24T04:34:00+00:00"
-    },
-    {
-      "id": "6042e3f380a3a80a",
-      "title": "Ahol a karácsonyfákat nevelik",
-      "link": "https://magyarmezogazdasag.hu/2026/12/23/ahol-a-karacsonyfakat-nevelik/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Növényvédelem",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-23T20:08:39+00:00"
     },
     {
       "id": "1ed5346e4a676ae8",
@@ -761,16 +781,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-21T07:11:00+00:00"
-    },
-    {
-      "id": "7aab38eb59deed26",
-      "title": "Luxuscikk lett a régen mindennapos magyar húsból: akár 20 ezer forintot is elkérnek kilójáért",
-      "link": "https://agronaplo.hu/agrarhirek/20261220/luxuscikk-lett-a-regen-mindennapos-magyar-husbol-akar-20-ezer-forintot-is-elkernek-kilojaert-41631",
-      "source": "Agro Napló",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-20T16:04:00+00:00"
     },
     {
       "id": "520583a237e3d183",
