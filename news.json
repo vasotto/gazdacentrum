@@ -1,13 +1,43 @@
 {
-  "generated_at": "2026-12-25T22:52:45.427492+00:00",
-  "item_count": 145,
+  "generated_at": "2026-12-26T05:50:53.877983+00:00",
+  "item_count": 146,
   "items": [
+    {
+      "id": "f6152dc01ecd0227",
+      "title": "Csendes átalakulás a magyar földeken: végleg kiszoríthatják a traktorokat?",
+      "link": "https://www.agrarszektor.hu/gepek/20261226/csendes-atalakulas-a-magyar-foldeken-vegleg-kiszorithatjak-a-traktorokat-66480",
+      "source": "Agrárszektor",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-26T05:01:00+00:00"
+    },
+    {
+      "id": "caeb5a945ac4e7de",
+      "title": "A fagyöngy nem csupán karácsonyi dísz: hogyan él, és miért különleges növény?",
+      "link": "https://agroforum.hu/szakcikkek/figyelmebe-ajanljuk/a-fagyongy-nem-csupan-karacsonyi-disz/",
+      "source": "Agrofórum",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-26T04:40:00+00:00"
+    },
+    {
+      "id": "d7b8937e120f55b0",
+      "title": "Megjelent Magyarországon a veszélyes lámpahordó-kabóca",
+      "link": "https://mezohir.hu/2026/12/26/mezogazdasag-lampahordo-kaboca-fenyegeti-a-szoloultetvenyeket/",
+      "source": "Mezőhír",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-26T04:34:00+00:00"
+    },
     {
       "id": "eb72f1d1bbbb1944",
       "title": "Tekintsünk másként a vadrózsákra",
       "link": "https://magyarmezogazdasag.hu/2026/12/25/tekintsunk-maskent-a-vadrozsakra/",
       "source": "Magyar Mezőgazdaság",
-      "category": "Növénytermesztés",
+      "category": "Kertészet",
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-25T20:05:14+00:00"
@@ -483,16 +513,6 @@
       "published_at": "2026-12-24T06:10:00+00:00"
     },
     {
-      "id": "116631f26560a9cf",
-      "title": "A fenyő nem egyenlő a karácsonyfával: ismerje meg a tűlevelűek meglepően változatos világát!",
-      "link": "https://agroforum.hu/szakcikkek/figyelmebe-ajanljuk/a-fenyo-nem-egyenlo-a-karacsonyfaval/",
-      "source": "Agrofórum",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T04:40:00+00:00"
-    },
-    {
       "id": "9f36558da7ec8939",
       "title": "Egy év munkája kerül ma a karácsonyi asztalra",
       "link": "https://mezohir.hu/2026/12/24/mezogazdasag-karacsony-az-unnepi-asztalon/",
@@ -771,16 +791,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-21T07:59:00+00:00"
-    },
-    {
-      "id": "22302b725b55dbfc",
-      "title": "A növény nem a naptár szerint él, ezt tanította 2026",
-      "link": "https://mezohir.hu/2026/12/21/mezogazdasag-mit-tanitott-iden-a-fenologia/",
-      "source": "Mezőhír",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-21T07:11:00+00:00"
     },
     {
       "id": "520583a237e3d183",
