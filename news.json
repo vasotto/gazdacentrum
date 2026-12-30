@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-29T19:56:21.314031+00:00",
-  "item_count": 127,
+  "generated_at": "2026-12-30T06:20:49.653614+00:00",
+  "item_count": 142,
   "items": [
+    {
+      "id": "35a59a33a0e99664",
+      "title": "A szőlőlevél, a tőke egészségének élő tükre",
+      "link": "https://magyarmezogazdasag.hu/2026/12/30/a-szololevel-a-toke-egeszsegenek-elo-tukre/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-30T07:07:58+00:00"
+    },
+    {
+      "id": "40198c43c21ef133",
+      "title": "Kígyótenyésztés: terrárium vagy rack-rendszer?",
+      "link": "https://magyarmezogazdasag.hu/2026/12/30/kigyok-elhelyezesenek-lehetosegei-a-tenyeszteshez/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Állattenyésztés",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-30T06:11:37+00:00"
+    },
+    {
+      "id": "e66cea6eb57a47dc",
+      "title": "Egy 120 négyzetméteres ház egész télen fűthető homokkal",
+      "link": "https://agroforum.hu/agrarhirek/megujulo-energia/egy-120-negyzetmeteres-haz-egesz-telen-futheto-homokkal/",
+      "source": "Agrofórum",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-30T06:10:00+00:00"
+    },
+    {
+      "id": "e4b8c1ceaf395a11",
+      "title": "Új korszak kezdődhet a magyar erdőkben: meglepő eredményt hozott a kísérlet",
+      "link": "https://www.agrarszektor.hu/fenntarthatosag/20261230/uj-korszak-kezdodhet-a-magyar-erdokben-meglepo-eredmenyt-hozott-a-kiserlet-66594",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-30T06:01:00+00:00"
+    },
+    {
+      "id": "55198c1ed7f5e06e",
+      "title": "Sorsfordító év előtt áll a magyar borágazat: családi gazdaságok mehetnek csődbe",
+      "link": "https://www.agrarszektor.hu/noveny/20261230/sorsfordito-ev-elott-all-a-magyar-boragazat-csaladi-gazdasagok-mehetnek-csodbe-66471",
+      "source": "Agrárszektor",
+      "category": "Agrárgazdaság",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-30T05:01:00+00:00"
+    },
+    {
+      "id": "992edc82941fc224",
+      "title": "Robot végzi az alma ritkítását a mezőgazdaságban",
+      "link": "https://mezohir.hu/2026/12/30/robotikus-almaritkitas-a-mezogazdasagban/",
+      "source": "Mezőhír",
+      "category": "Kertészet",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-30T04:34:00+00:00"
+    },
+    {
+      "id": "31b7eee3391fb92a",
+      "title": "Hagymakalendárium – valóban megjósolható szilveszterkor a következő év időjárása?",
+      "link": "https://magyarmezogazdasag.hu/2026/12/29/hagymakalendarium-valoban-megjosolhato-szilveszterkor-a-kovetkezo-ev-idojarasa/",
+      "source": "Magyar Mezőgazdaság",
+      "category": "Időjárás és vízgazdálkodás",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-29T21:03:53+00:00"
+    },
     {
       "id": "ec8242b96bea45f0",
       "title": "A pirospaprika élénkpiros színéhez a sárga magok is kellenek…",
@@ -143,6 +213,16 @@
       "published_at": "2026-12-29T14:33:00+00:00"
     },
     {
+      "id": "f1a7a344360feaa7",
+      "title": "Milyen kockázatokat rejt a fahéj fogyasztása?",
+      "link": "https://agroforum.hu/agrarhirek/eletmod-gasztronomia/milyen-kockazatokat-rejt-a-fahej-fogyasztasa/",
+      "source": "Agrofórum",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-29T14:10:00+00:00"
+    },
+    {
       "id": "ea6bfcab29888785",
       "title": "Hét wellnessdivat mérlegen: mit vigyünk magunkkal 2027-be?",
       "link": "https://magyarmezogazdasag.hu/2026/12/29/het-wellnessdivat-merlegen-mit-vigyunk-magunkkal-2027-be/",
@@ -191,6 +271,16 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-29T12:31:00+00:00"
+    },
+    {
+      "id": "1698d4d9bc0167ad",
+      "title": "Dimenzióugrás a motorteljesítmény- és nyomatékvizsgálat terén: prémium német termék a piacon",
+      "link": "https://agroforum.hu/agrarhirek/gepinfo/dimenziougras-a-motorteljesitmeny-es-nyomatekvizsgalat-teren-premium-nemet-termek-a-piacon/",
+      "source": "Agrofórum",
+      "category": "Gépesítés",
+      "content_type": "Piaci adat",
+      "source_type": "portál",
+      "published_at": "2026-12-29T12:10:00+00:00"
     },
     {
       "id": "995f08c814552095",
@@ -263,6 +353,16 @@
       "published_at": "2026-12-29T09:31:00+00:00"
     },
     {
+      "id": "a4f35ab459e726f6",
+      "title": "Kevesen ismerik a Balaton legnagyobb titkát, pedig ott van a szemük előtt",
+      "link": "https://agroforum.hu/agrarhirek/nagyvilag/kevesen-ismerik-a-balaton-legnagyobb-titkat-pedig-ott-van-a-szemuk-elott/",
+      "source": "Agrofórum",
+      "category": "Általános agrár",
+      "content_type": "",
+      "source_type": "portál",
+      "published_at": "2026-12-29T08:10:00+00:00"
+    },
+    {
       "id": "140b2cd8bb77d177",
       "title": "Hörcsög a lakásban: Kis lakó, nagy felelősség",
       "link": "https://magyarmezogazdasag.hu/2026/12/29/horcsog-a-lakasban-kis-lako-nagy-felelosseg/",
@@ -333,34 +433,14 @@
       "published_at": "2026-12-29T07:00:00+00:00"
     },
     {
-      "id": "64998b8e4459dabf",
-      "title": "Friss! Agrárszektor időjárás előrejelzés: 2026.12.29. kedd",
-      "link": "https://www.agrarszektor.hu/noveny/20261229/friss-agrarszektor-idojaras-elorejelzes-20261229-kedd-66587",
-      "source": "Agrárszektor",
-      "category": "Időjárás és vízgazdálkodás",
+      "id": "3fd8f0fb0d84e038",
+      "title": "Milliomos lett a traktoros attól, amit a földben talált szántás közben",
+      "link": "https://agroforum.hu/agrarhirek/nagyvilag/milliomos-lett-a-traktoros-attol-amit-a-foldben-talalt-szantas-kozben/",
+      "source": "Agrofórum",
+      "category": "Gépesítés",
       "content_type": "",
       "source_type": "portál",
-      "published_at": "2026-12-29T06:45:01+00:00"
-    },
-    {
-      "id": "654b14cd23a487f5",
-      "title": "Kikeltek a díszmadárfiókák – mire ügyeljünk a nevelésükkor?",
-      "link": "https://magyarmezogazdasag.hu/2026/12/29/kikeltek-a-diszmadarfiokak-mire-ugyeljunk-a-nevelesukkor/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-29T06:06:36+00:00"
-    },
-    {
-      "id": "5b1353b2c414e270",
-      "title": "Zseniális trükkel nyugtatják a madarakat szilveszterkor: ezt a zenét imádják a papagájok",
-      "link": "https://www.agrarszektor.hu/allat/20261229/zsenialis-trukkel-nyugtatjak-a-madarakat-szilveszterkor-ezt-a-zenet-imadjak-a-papagajok-66571",
-      "source": "Agrárszektor",
-      "category": "Agrárgazdaság",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-29T06:01:00+00:00"
+      "published_at": "2026-12-29T06:10:00+00:00"
     },
     {
       "id": "728f25464c969236",
@@ -371,26 +451,6 @@
       "content_type": "",
       "source_type": "portál",
       "published_at": "2026-12-29T04:34:00+00:00"
-    },
-    {
-      "id": "e6e9cebf6a3f6fb8",
-      "title": "Miért „csíp” másként a torma és a paprika?",
-      "link": "https://magyarmezogazdasag.hu/2026/12/28/miert-csip-maskent-a-torma-es-a-paprika/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Kertészet",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-28T21:03:28+00:00"
-    },
-    {
-      "id": "e71f3d7fcdbaf7d9",
-      "title": "Mit ettek a favágók a mecseki erdőben?",
-      "link": "https://magyarmezogazdasag.hu/2026/12/28/mit-ettek-a-favagok-a-mecseki-erdoben/",
-      "source": "Magyar Mezőgazdaság",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-28T20:02:26+00:00"
     },
     {
       "id": "1d032ce07b1f0cad",
@@ -671,16 +731,6 @@
       "content_type": "Piaci adat",
       "source_type": "portál",
       "published_at": "2026-12-24T07:11:00+00:00"
-    },
-    {
-      "id": "9f36558da7ec8939",
-      "title": "Egy év munkája kerül ma a karácsonyi asztalra",
-      "link": "https://mezohir.hu/2026/12/24/mezogazdasag-karacsony-az-unnepi-asztalon/",
-      "source": "Mezőhír",
-      "category": "Általános agrár",
-      "content_type": "",
-      "source_type": "portál",
-      "published_at": "2026-12-24T04:34:00+00:00"
     },
     {
       "id": "2820be79057288a1",
@@ -1123,6 +1173,16 @@
       "published_at": "2026-11-24T14:37:36+00:00"
     },
     {
+      "id": "cb72ca077bbcba1a",
+      "title": "A STEYR CERVUS CVT megállíthatatlan: újabb nemzetközi díjat kapott",
+      "link": "https://magtarkft.hu/a-steyr-cervus-cvt-megallithatatlan-ujabb-nemzetkozi-dijat-kapott/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-11-24T13:16:19+00:00"
+    },
+    {
       "id": "217eeceaed5d472f",
       "title": "Talajművelési gyakorlatok értékelése és talajegészségi átállás – SoilPATH",
       "link": "https://biokutatas.hu/kutatas/soilpath/",
@@ -1153,6 +1213,16 @@
       "published_at": "2026-11-17T14:15:46+00:00"
     },
     {
+      "id": "1bc137b148195dfa",
+      "title": "5 gyakori hiba a szántóföldi öntözésben",
+      "link": "https://magtarkft.hu/5-gyakori-hiba-a-szantofoldi-ontozesben/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-11-16T13:17:00+00:00"
+    },
+    {
       "id": "c49b396268d11c51",
       "title": "Alakítsuk együtt az európai növénynemesítés jövőjét! Felhívás kérdőív kitöltésére",
       "link": "https://biokutatas.hu/hir/alakitsuk-egyutt-az-europai-novenynemesites-jovojet-felhivas-kerdoiv-kitoltesere/",
@@ -1173,6 +1243,66 @@
       "published_at": "2026-11-13T22:26:30+00:00"
     },
     {
+      "id": "73bb3e920f1820e3",
+      "title": "A STEYR 6440 Cervus CVT nyerte el a Tractor of the Year 2027 díjat a HighPower kategóriában",
+      "link": "https://magtarkft.hu/a-steyr-6440-cervus-cvt-nyerte-el-a-tractor-of-the-year-2027-dijat-a-highpower-kategoriaban/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-11-11T09:10:40+00:00"
+    },
+    {
+      "id": "bb3554a1b95586e1",
+      "title": "A STEYR Spezial F CVT első nyilvános bemutatója az EIMA 2026 kiállításon",
+      "link": "https://magtarkft.hu/a-steyr-spezial-f-cvt-elso-nyilvanos-bemutatoja-az-eima-2026-kiallitason/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-10-22T13:35:21+00:00"
+    },
+    {
+      "id": "e1c8520bdfa1d774",
+      "title": "A Dammann működése zavartalanul folytatódik",
+      "link": "https://magtarkft.hu/dammann-mukodes-zavartalan",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-10-08T11:36:59+00:00"
+    },
+    {
+      "id": "5390295f692e3eb4",
+      "title": "Reinke rendszerek szezonvégi karbantartása: így készítse fel öntözőrendszerét a télre",
+      "link": "https://magtarkft.hu/reinke-szezonvegi-karbantartas",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-09-30T13:13:07+00:00"
+    },
+    {
+      "id": "c0ae1d673c9c1a97",
+      "title": "DAMMANN önjáró permetezők John Deere vezérléssel és ISOBUS rendszerrel",
+      "link": "https://magtarkft.hu/dammann-onjaro-permetezok-john-deere-vezerlessel-es-isobus-rendszerrel/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-09-23T11:38:23+00:00"
+    },
+    {
+      "id": "b9910decf50346f4",
+      "title": "STEYR HYTRAC: hidrogénhajtású traktorral kutatják a mezőgazdaság energiafüggetlenebb jövőjét",
+      "link": "https://magtarkft.hu/steyr-hytrac-hidrogenhajtasu-traktorral-kutatjak-a-mezogazdasag-energiafuggetlenebb-jovojet/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-09-19T13:10:32+00:00"
+    },
+    {
       "id": "e78c6b7552e8749c",
       "title": "Nem szabad leírni a kalászosok jövőjét",
       "link": "https://phylazonit.hu/nem-szabad-leirni-a-kalaszosok-jovojet/",
@@ -1181,6 +1311,16 @@
       "content_type": "",
       "source_type": "ceges",
       "published_at": "2026-09-14T08:18:49+00:00"
+    },
+    {
+      "id": "9850f7d31f2e64ae",
+      "title": "DAMMANN önjárók Güstrower műtrágyaszóró adapterrel",
+      "link": "https://magtarkft.hu/dammann-onjarok-gustrower-mutragyaszoro-adapterrel/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-09-10T12:05:05+00:00"
     },
     {
       "id": "be597cab048ed5c0",
@@ -1271,6 +1411,16 @@
       "content_type": "",
       "source_type": "ceges",
       "published_at": "2026-07-30T13:35:05+00:00"
+    },
+    {
+      "id": "cc05075295cc95b7",
+      "title": "Újabb elismerés: a STEYR Cervus CVT RED DOT díjat nyert",
+      "link": "https://magtarkft.hu/ujabb-elismeres-a-steyr-cervus-cvt-red-dot-dijat-nyert/",
+      "source": "Magtár Kft.",
+      "category": "Gépesítés",
+      "content_type": "",
+      "source_type": "ceges",
+      "published_at": "2026-04-27T11:14:30+00:00"
     }
   ],
   "errors": [
